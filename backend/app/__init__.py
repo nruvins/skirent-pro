@@ -1,0 +1,2 @@
+"""Ski rental backend package."""
+

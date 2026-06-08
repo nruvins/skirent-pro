@@ -1,0 +1,22 @@
+INFO:     Will watch for changes in these directories: ['D:\\diplom\\backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [55200] using WatchFiles
+INFO:     Started server process [54732]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\core\config.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54732]
+WARNING:  WatchFiles detected changes in 'app\schemas\auth.py', 'app\schemas\__init__.py', 'app\api\v1\endpoints\auth.py', 'app\services\auth.py'. Reloading...
+INFO:     Started server process [49592]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [49592]
+INFO:     Started server process [39408]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.

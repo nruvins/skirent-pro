@@ -1,0 +1,45 @@
+2026-05-11 21:48:03,976 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-05-11 21:48:03,977 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("clients")
+2026-05-11 21:48:03,978 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:03,987 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("equipment_categories")
+2026-05-11 21:48:03,988 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:03,993 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("equipment_units")
+2026-05-11 21:48:03,994 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:03,998 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("maintenance_history")
+2026-05-11 21:48:04,001 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,004 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("order_items")
+2026-05-11 21:48:04,005 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,008 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("order_statuses")
+2026-05-11 21:48:04,009 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,011 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("package_details")
+2026-05-11 21:48:04,012 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,017 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("rental_orders")
+2026-05-11 21:48:04,018 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,020 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("roles")
+2026-05-11 21:48:04,021 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,023 INFO sqlalchemy.engine.Engine PRAGMA main.table_info("users")
+2026-05-11 21:48:04,024 INFO sqlalchemy.engine.Engine [raw sql] ()
+2026-05-11 21:48:04,027 INFO sqlalchemy.engine.Engine COMMIT
+2026-05-11 21:48:04,035 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+2026-05-11 21:48:04,172 INFO sqlalchemy.engine.Engine SELECT roles.id, roles.role_name, roles.description 
+FROM roles
+2026-05-11 21:48:04,177 INFO sqlalchemy.engine.Engine [generated in 0.00445s] ()
+2026-05-11 21:48:04,189 INFO sqlalchemy.engine.Engine SELECT order_statuses.id, order_statuses.status_name 
+FROM order_statuses
+2026-05-11 21:48:04,190 INFO sqlalchemy.engine.Engine [generated in 0.00086s] ()
+2026-05-11 21:48:04,204 INFO sqlalchemy.engine.Engine SELECT users.id, users.email, users.username, users.hashed_password, users.role_id, users.is_active, users.created_at 
+FROM users 
+WHERE users.username = ?
+2026-05-11 21:48:04,205 INFO sqlalchemy.engine.Engine [generated in 0.00083s] ('admin',)
+2026-05-11 21:48:04,211 INFO sqlalchemy.engine.Engine SELECT equipment_categories.id, equipment_categories.name, equipment_categories.parent_id 
+FROM equipment_categories 
+WHERE equipment_categories.name = ?
+2026-05-11 21:48:04,214 INFO sqlalchemy.engine.Engine [generated in 0.00286s] ('Ëèæ³',)
+2026-05-11 21:48:04,221 INFO sqlalchemy.engine.Engine SELECT equipment_categories.id, equipment_categories.name, equipment_categories.parent_id 
+FROM equipment_categories 
+WHERE equipment_categories.name = ?
+2026-05-11 21:48:04,222 INFO sqlalchemy.engine.Engine [cached since 0.01108s ago] ('Skis',)
+2026-05-11 21:48:04,233 INFO sqlalchemy.engine.Engine SELECT equipment_units.id, equipment_units.category_id, equipment_units.name, equipment_units.brand_model, equipment_units.size, equipment_units.rental_cost, equipment_units.current_status, equipment_units.technical_condition, equipment_units.is_package, equipment_categories.name AS name_1 
+FROM equipment_units JOIN equipment_categories ON equipment_units.category_id = equipment_categories.id
+2026-05-11 21:48:04,234 INFO sqlalchemy.engine.Engine [generated in 0.00152s] ()
+2026-05-11 21:48:04,239 INFO sqlalchemy.engine.Engine COMMIT
